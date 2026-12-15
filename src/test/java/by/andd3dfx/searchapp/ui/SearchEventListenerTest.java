@@ -22,7 +22,7 @@ public class SearchEventListenerTest {
 
     @Before
     public void setUp() {
-        eventListener = new SearchEventListener(runnable);
+        eventListener = new SearchEventListener(runnable, Runnable::run);
     }
 
     @Test

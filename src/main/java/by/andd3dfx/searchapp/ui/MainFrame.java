@@ -65,7 +65,7 @@ public class MainFrame extends JFrame {
         });
     }
 
-    private void updateTable(List<SearchResultItem> searchResult, JTable searchResultTable) {
+    static void updateTable(List<SearchResultItem> searchResult, JTable searchResultTable) {
         DefaultTableModel tableModel = (DefaultTableModel) searchResultTable.getModel();
         tableModel.setRowCount(0);
 
